@@ -23,7 +23,7 @@ const App = () => {
     "Clique nos itens que podem ser criadouros do mosquito!"
   );
 
-  const containerVariants = {
+  const containerVariants: any = {
     hidden: { opacity: 0 },
     visible: {
       opacity: 1,
@@ -33,7 +33,7 @@ const App = () => {
     },
   };
 
-  const itemVariants = {
+  const itemVariants: any = {
     hidden: { y: 20, opacity: 0 },
     visible: {
       y: 0,
@@ -45,7 +45,7 @@ const App = () => {
     },
   };
 
-  const floatingMosquitoVariants = {
+  const floatingMosquitoVariants: any = {
     animate: {
       y: ["-5px", "5px", "-5px"],
       x: ["-5px", "5px", "-5px"],
@@ -57,7 +57,7 @@ const App = () => {
     },
   };
 
-  const floatingLeafVariants = {
+  const floatingLeafVariants: any = {
     animate: {
       y: ["-3px", "3px", "-3px"],
       x: ["-3px", "3px", "-3px"],
@@ -70,7 +70,7 @@ const App = () => {
     },
   };
 
-  const AnimatedIcon = ({ icon: Icon, text }) => (
+  const AnimatedIcon = ({ icon: Icon, text }: any) => (
     <motion.div
       className="flex flex-col items-center p-4 text-center"
       whileHover={{ scale: 1.1 }}
@@ -81,7 +81,7 @@ const App = () => {
     </motion.div>
   );
 
-  const PreventionCard = ({ icon: Icon, title, description }) => (
+  const PreventionCard = ({ icon: Icon, title, description }: any) => (
     <motion.div
       className="bg-white p-6 rounded-3xl shadow-lg flex flex-col items-center text-center max-w-sm"
       variants={itemVariants}
@@ -95,7 +95,7 @@ const App = () => {
     </motion.div>
   );
 
-  const LifecycleStage = ({ icon: Icon, title, description }) => (
+  const LifecycleStage = ({ icon: Icon, title, description }: any) => (
     <motion.div
       className="flex flex-col items-center text-center"
       variants={itemVariants}
@@ -130,7 +130,7 @@ const App = () => {
     },
   ];
 
-  const handleItemClick = (item) => {
+  const handleItemClick = (item: any) => {
     if (item.isBreedingGround) {
       setScore(score + 1);
       setMessage("Parabéns! Você encontrou um criadouro!");
